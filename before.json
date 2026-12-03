@@ -1,0 +1,36 @@
+{
+  "phase": "before",
+  "sourceCommit": "4c9fd7c4994bff4daa57b4c42a3eab4f6431c720",
+  "syntheticData": true,
+  "viewport": {
+    "width": 1280,
+    "height": 800
+  },
+  "theme": "light",
+  "query": "1799",
+  "visibleIssueKeys": [],
+  "requests": [
+    {
+      "method": "GET",
+      "path": "/rest/api/3/myself"
+    },
+    {
+      "method": "GET",
+      "path": "/rest/api/3/project/search"
+    },
+    {
+      "method": "GET",
+      "path": "/rest/api/3/field"
+    },
+    {
+      "method": "POST",
+      "path": "/rest/api/3/search/jql",
+      "jql": "assignee = currentUser() AND statusCategory != Done ORDER BY updated DESC"
+    },
+    {
+      "method": "POST",
+      "path": "/rest/api/3/search/jql",
+      "jql": "text ~ \"1799*\""
+    }
+  ]
+}

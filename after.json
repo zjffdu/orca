@@ -1,0 +1,43 @@
+{
+  "phase": "after",
+  "sourceCommit": "bd12d6a46cb97c07c272f76a8667a978cbab9513",
+  "syntheticData": true,
+  "viewport": {
+    "width": 1280,
+    "height": 800
+  },
+  "theme": "light",
+  "query": "1799",
+  "visibleIssueKeys": [
+    "ALPHA-1799",
+    "BETA-1799"
+  ],
+  "requests": [
+    {
+      "method": "GET",
+      "path": "/rest/api/3/myself"
+    },
+    {
+      "method": "GET",
+      "path": "/rest/api/3/project/search"
+    },
+    {
+      "method": "GET",
+      "path": "/rest/api/3/field"
+    },
+    {
+      "method": "POST",
+      "path": "/rest/api/3/search/jql",
+      "jql": "assignee = currentUser() AND statusCategory != Done ORDER BY updated DESC"
+    },
+    {
+      "method": "GET",
+      "path": "/rest/api/3/issue/picker"
+    },
+    {
+      "method": "POST",
+      "path": "/rest/api/3/search/jql",
+      "jql": "key in (\"ALPHA-1799\", \"BETA-1799\") ORDER BY updated DESC"
+    }
+  ]
+}
